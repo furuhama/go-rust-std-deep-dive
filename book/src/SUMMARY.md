@@ -7,6 +7,7 @@
 - [1. io という抽象化](io-abstraction.md)
 - [2. エコーサーバ、2つの答え](echo-server.md)
 - [3. 隠されたイベントループ](event-loop.md)
+- [4. io の合成を自作する](io-composition.md)
 
 # ハンズオン編
 
