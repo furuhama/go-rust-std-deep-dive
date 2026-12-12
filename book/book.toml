@@ -1,0 +1,8 @@
+[book]
+title = "Go / Rust 標準ライブラリ Deep Dive"
+authors = ["furuhama"]
+language = "ja"
+src = "src"
+
+[output.html]
+git-repository-url = "https://github.com/furuhama/go-rust-std-deep-dive"
