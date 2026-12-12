@@ -11,7 +11,7 @@ type User struct {
     Age  int    `json:"age"`
 }
 
-data, err := json.Marshal(User{Name: "ham", Age: 31})
+data, err := json.Marshal(User{Name: "hamm", Age: 31})
 ```
 
 Go の json は、実行時にリフレクションで構造体を走査します。
